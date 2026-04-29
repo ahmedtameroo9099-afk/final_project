@@ -129,6 +129,7 @@ body {
 .main-content article h3 { font-size: 1.15rem; color: var(--red); margin-bottom: 8px; }
 .main-content article p  { color: #555; line-height: 1.7; font-size: 0.97rem; }
 .main-content article ul { color: #271010; line-height: 1.6; font-size: 1.2; margin-inline-start: 50px;}
+.main-content article video { border-radius: 25px; height: 500px; width: 300px;}
 
 /* ===== CONTACT ===== */
 .contact-info { list-style: none; margin-top: 10px; }
