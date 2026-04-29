@@ -1,8 +1,9 @@
 /* ===== switch.js — Theme Switcher ===== */
 
 const THEMES = {
-    light: { file: 'lightTheme.css', label: '☀️ Light Theme' },
-    blue:  { file: 'blueTheme.css',  label: '🌙 Blue Theme'  }
+    light: { file: 'lightTheme.css', label: 'Light Theme' },
+    blue:  { file: 'blueTheme.css',  label: 'Blue Theme'  },
+    dark:  { file: 'darkTheme.css',  label: 'Dark Theme'  }
 };
 
 const STORAGE_KEY = 'elsafa-theme';
@@ -144,7 +145,7 @@ function injectPickerStyles() {
     document.head.appendChild(style);
 }
 
-/* --- Responsive (hamburger) button wiring --- */
+/* --- Responsive button wiring --- */
 function wireResponsiveBtn() {
     const btn = document.getElementById('response');
     const topNav = document.getElementById('topNav');
